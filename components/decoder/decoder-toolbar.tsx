@@ -1,4 +1,9 @@
+'use client'
+
+import { ViewToggle } from '@/components/layout/view-toggle'
 import { SportsCommunity, FeatureCategory } from '@/lib/corpus'
+import { CATEGORY_PLAIN } from '@/lib/plain-language'
+import { useViewMode } from '@/lib/view-mode'
 
 const COMMUNITIES: ('All' | SportsCommunity)[] = ['All', 'Soccer/Futbol', 'NBA', 'NFL']
 
@@ -28,6 +33,8 @@ export function DecoderToolbar({
   searchQuery: string
   onSearchChange: (value: string) => void
 }) {
+  const { pick } = useViewMode()
+
   return (
     <div className="flex flex-wrap items-end gap-4 border-b border-slate-300 bg-slate-50 px-4 py-4 md:px-6">
       <div>
@@ -59,7 +66,7 @@ export function DecoderToolbar({
 
       <label className="block">
         <span className="mb-1.5 block font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-500">
-          Category
+          {pick('Type of slang', 'Category')}
         </span>
         <select
           className={FIELD}
@@ -68,11 +75,13 @@ export function DecoderToolbar({
         >
           {CATEGORIES.map((cat) => (
             <option key={cat} value={cat}>
-              {cat}
+              {cat === 'All' ? 'All' : pick(CATEGORY_PLAIN[cat], cat)}
             </option>
           ))}
         </select>
       </label>
+
+      <ViewToggle />
 
       <label className="block w-full sm:ml-auto sm:w-64">
         <span className="mb-1.5 block font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-500">

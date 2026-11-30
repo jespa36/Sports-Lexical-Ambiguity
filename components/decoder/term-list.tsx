@@ -1,4 +1,8 @@
+'use client'
+
 import { CorpusEntry } from '@/lib/corpus'
+import { CATEGORY_PLAIN } from '@/lib/plain-language'
+import { useViewMode } from '@/lib/view-mode'
 import { COMMUNITY_STYLES } from './community-styles'
 
 export function TermList({
@@ -10,10 +14,14 @@ export function TermList({
   selectedId: string | null
   onSelect: (id: string | null) => void
 }) {
+  const { isLinguistic, pick } = useViewMode()
+
   if (entries.length === 0) {
     return (
       <div className="flex h-full items-center justify-center p-6">
-        <p className="text-sm text-slate-500">No entries match the selected filters.</p>
+        <p className="text-sm text-slate-500">
+          {pick('No posts match those filters.', 'No entries match the selected filters.')}
+        </p>
       </div>
     )
   }
@@ -41,14 +49,16 @@ export function TermList({
                   <span className={`border px-1.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider ${style.chip}`}>
                     {style.label}
                   </span>
-                  <span className="truncate text-[11px] text-slate-500">{entry.category}</span>
+                  <span className="truncate text-[11px] text-slate-500">
+                    {pick(CATEGORY_PLAIN[entry.category], entry.category)}
+                  </span>
                 </span>
                 <span className="line-clamp-2 text-base font-bold leading-snug text-slate-900">
                   {entry.targetExpression}
                 </span>
                 {/* Short preview only; the full breakdown lives in the side panel. */}
                 <span className="line-clamp-2 text-sm leading-relaxed text-slate-600">
-                  {entry.sociolectMeaning}
+                  {isLinguistic ? entry.sociolectMeaning : (entry.casual?.summary ?? entry.sociolectMeaning)}
                 </span>
               </button>
             </li>
