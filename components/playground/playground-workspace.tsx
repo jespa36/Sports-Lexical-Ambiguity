@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { ViewToggle } from '@/components/layout/view-toggle'
 import { Section } from '@/components/layout/section'
 import { SPORTSTWT_CORPUS } from '@/lib/corpus'
 import type { CorpusEntry } from '@/lib/corpus'
@@ -14,7 +15,7 @@ import type { CommunityLens, PlaygroundResult } from './types'
 const normalize = (s: string) => s.trim().toLowerCase().replace(/\s+/g, ' ')
 
 /*
- * [ note → input → baseline | sociolect ] | [ preset posts ]
+ * [ view toggle → note → input → baseline | sociolect ] | [ preset posts ]
  * VADER scores any post. The community reading is available for corpus posts only (Planned otherwise).
  */
 export function PlaygroundWorkspace() {
@@ -47,6 +48,8 @@ export function PlaygroundWorkspace() {
     <Section id="playground" spacing="sm">
       <div className="grid gap-6 lg:grid-cols-[1fr_380px]">
         <div className="flex flex-col gap-6">
+          <ViewToggle />
+
           <DesignNote />
 
           <TweetInput
