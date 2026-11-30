@@ -1,0 +1,8 @@
+{
+  "/about/page": "app/about/page.js",
+  "/decoder/page": "app/decoder/page.js",
+  "/findings/page": "app/findings/page.js",
+  "/method/page": "app/method/page.js",
+  "/page": "app/page.js",
+  "/playground/page": "app/playground/page.js"
+}
