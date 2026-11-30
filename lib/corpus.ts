@@ -42,7 +42,7 @@ export interface CorpusEntryInput {
     whyNLPFails: string;
   };
   /**
-   * Optional fan-friendly wording shown in Casual view.
+   * fan-friendly wording shown in Casual view.
    * Anything left out falls back to the academic text above.
    */
   casual?: {
