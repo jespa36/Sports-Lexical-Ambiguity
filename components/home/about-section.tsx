@@ -1,25 +1,30 @@
 import { Section } from '@/components/layout/section'
 
+/* title = plain name fans see first; term = the linguistics name, shown small underneath. */
 const CATEGORIES = [
   {
     badge: '01',
-    title: 'Lexical Ambiguity (Polysemy)',
-    text: 'Everyday words like "cook" or "sell" take on completely different meanings depending on the game context and who is tweeting.',
+    title: 'One word, different meanings',
+    term: 'Lexical ambiguity (polysemy)',
+    text: 'Everyday words like "cook" or "sell" mean something completely different depending on the game and who is tweeting.',
   },
   {
     badge: '02',
-    title: 'Valence Inversion',
-    text: 'Words that look negative in a standard dictionary—like "sick" or "disgusting"—actually mean high praise when a player makes a big play.',
+    title: 'Bad word, big praise',
+    term: 'Valence inversion',
+    text: 'Words that sound negative, like "sick" or "disgusting," actually mean high praise after a big play.',
   },
   {
     badge: '03',
-    title: 'Multi-Word Expression',
-    text: 'Phrases where you can\'t figure out what a fan means just by adding up the dictionary score of each separate word.',
+    title: 'Phrases with a hidden meaning',
+    term: 'Multi-word expression',
+    text: 'Some phrases only make sense as a whole. You can\'t get the meaning by scoring each word on its own.',
   },
   {
     badge: '04',
-    title: 'Morphological Blend',
-    text: 'Blended nicknames and fan-made words that pack banter, criticism, or inside jokes into one combined term.',
+    title: 'Mashed-up fan words',
+    term: 'Morphological blend',
+    text: 'Blended nicknames and fan-made words that pack banter, criticism, or an inside joke into one term.',
   },
 ]
 
@@ -32,20 +37,19 @@ export function AboutSection() {
             The Problem
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
-            Why Dictionary Polarity Breaks Down on Sports Twitter
+            Why a Word List Can&rsquo;t Read Sports Twitter
           </h2>
           <p className="mt-5 text-base leading-relaxed text-slate-700">
             When a fan tweets that a player &ldquo;cooked&rdquo; the defense or
             &ldquo;sold&rdquo; the game, a basic sentiment tool just checks each
-            word against a static positive or negative list. On sports Twitter,
-            banter, inside jokes, and game context completely flip what those
-            words actually mean.
+            word against a good-or-bad list. On sports Twitter, banter, inside
+            jokes, and game context completely flip what those words actually
+            mean.
           </p>
           <p className="mt-4 text-base leading-relaxed text-slate-700">
-            The idea I first had was to build a small corpus that pairs real fan
-            tweets with their literal dictionary reading, what fans actually
-            mean, and the exact pragmatic mechanism that trips up baseline NLP
-            classifiers.
+            So I built a small collection of real fan tweets. Each one is paired
+            with what the words literally say, what fans actually mean, and the
+            specific language trick that fools the basic tool.
           </p>
         </div>
 
@@ -54,10 +58,9 @@ export function AboutSection() {
             Negative → Positive
           </p>
           <figcaption className="mt-3 text-sm leading-relaxed text-slate-700">
-            A literal sentiment tool flags words like{' '}
-            <em>&ldquo;disgusting&rdquo;</em> or <em>&ldquo;fried&rdquo;</em>{' '}
-            as negative, missing that fans are hyping up a tough shot or clowning
-            a defender after an ankle-breaker.
+            A basic tool flags words like <em>&ldquo;disgusting&rdquo;</em> or{' '}
+            <em>&ldquo;fried&rdquo;</em> as negative, missing that fans are
+            hyping up a tough shot or clowning a defender after an ankle-breaker.
           </figcaption>
           <div
             className="mt-6 h-2 overflow-hidden bg-slate-200"
@@ -66,8 +69,8 @@ export function AboutSection() {
             <div className="h-full w-3/4 bg-[#0E1E5B]" />
           </div>
           <p className="mt-4 font-mono text-xs text-slate-500">
-            Comparing <code>vaderBaseline</code> against{' '}
-            <code>actualIntent</code> across annotated posts.
+            Comparing the basic tool&rsquo;s reading with what fans actually meant,
+            post by post.
           </p>
         </figure>
       </div>
@@ -79,7 +82,10 @@ export function AboutSection() {
               {item.badge}
             </div>
             <h3 className="font-semibold text-slate-900">{item.title}</h3>
-            <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
+            <p className="mt-1 font-mono text-[11px] uppercase tracking-wider text-slate-500">
+              {item.term}
+            </p>
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">
               {item.text}
             </p>
           </div>

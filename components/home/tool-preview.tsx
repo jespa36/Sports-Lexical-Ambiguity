@@ -3,10 +3,10 @@ import { SPORTSTWT_CORPUS } from '@/lib/corpus'
 import { scoreVader } from '@/lib/vader'
 
 const MECHANISMS = [
-  'Banter & Mock Insults: Trash talk that actually shows respect or camaraderie inside a fanbase.',
-  'Conversational Implicature: What readers pick up from game context beyond the literal words.',
-  'Presupposition & In-Group Signaling: Shared match history or player lore that insiders already know.',
-  'NLP Failure Breakdown: Pointing out the exact word or phrase that tripped up the baseline classifier.',
+  'Banter & mock insults: Trash talk that actually shows respect or camaraderie inside a fanbase.',
+  'Hints: What fans pick up from the game situation beyond the literal words.',
+  'Inside knowledge: Shared match history or player lore that insiders already know.',
+  'Where the tool slips: The exact word or phrase that tripped up the basic tool.',
 ]
 
 export function ToolPreview() {
@@ -34,21 +34,20 @@ export function ToolPreview() {
             Side-by-Side Comparison
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
-            Surface NLP Label vs. What Fans Actually Mean
+            The Tool&rsquo;s Label vs. What Fans Actually Mean
           </h2>
           <p className="mt-5 text-base leading-relaxed text-slate-700">
-            The site is built around two main tools—the Decoder and the
-            Playground—where you can test out tweets and see firsthand how
-            standard NLP models misread the slang and miss the real context.
+            The site has two main tools: the Decoder and the Playground. Use them
+            to see how a basic sentiment tool misreads slang and misses what is
+            really going on in a post.
           </p>
           <p className="mt-4 text-base leading-relaxed text-slate-700">
-            With this being said, every post in <code>lib/corpus.ts</code>{' '}
-            connects directly to this preview and updates as I add more
-            entries.
+            Every post here comes from my collection, and the examples update as
+            I add more.
           </p>
 
           <h3 className="mt-8 font-mono text-xs font-semibold uppercase tracking-widest text-slate-900">
-            What Each Entry Tracks
+            What Each Post Shows
           </h3>
           <ul className="mt-3 flex flex-col gap-2.5">
             {MECHANISMS.map((item) => (
@@ -69,7 +68,7 @@ export function ToolPreview() {
         <figure className="border border-slate-300 bg-slate-50">
           <div className="p-6 md:p-8">
             <p className="font-mono text-xs uppercase tracking-widest text-[#0E1E5B]">
-              Corpus Entry // {sample.community}
+              Example post // {sample.community}
             </p>
             <div className="mt-4 border border-slate-300 bg-white p-6">
               <p className="text-base font-medium text-slate-900">
@@ -79,7 +78,7 @@ export function ToolPreview() {
               <div className="mt-6 flex flex-col gap-4 border-t border-slate-200 pt-5 sm:flex-row sm:items-center">
                 <div className="flex size-24 shrink-0 flex-col items-center justify-center border border-slate-300 bg-slate-100 text-center">
                   <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-600">
-                    VADER Label
+                    Basic tool says
                   </span>
                   <span className="mt-1 font-mono text-sm font-bold text-slate-900">
                     {sample.vaderBaseline.label}
@@ -87,7 +86,7 @@ export function ToolPreview() {
                 </div>
                 <div className="text-sm text-slate-700">
                   <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#0E1E5B]">
-                    Actual Intent: {sample.nlpComparison.actualIntent}
+                    Fans mean: {sample.nlpComparison.actualIntent}
                   </p>
                   <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
                     {sample.nlpComparison.whyNLPFails}
@@ -96,8 +95,7 @@ export function ToolPreview() {
               </div>
             </div>
             <figcaption className="mt-4 font-mono text-xs text-slate-500">
-              Pulled live from <code>SPORTSTWT_CORPUS</code> in{' '}
-              <code>lib/corpus.ts</code>.
+              Pulled live from the post collection.
             </figcaption>
           </div>
         </figure>

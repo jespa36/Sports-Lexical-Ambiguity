@@ -4,18 +4,21 @@ import { Section } from '@/components/layout/section'
 const STEPS = [
   {
     num: '01',
-    title: 'Pull 30 Real Fan Posts',
-    text: 'Gather 10 tweets each from Soccer/Futbol, NBA, and NFL communities where slang or banter shifts the surface meaning.',
+    title: 'Collect 30 Real Fan Posts',
+    term: null,
+    text: '10 tweets each from Soccer, NBA, and NFL Twitter, where slang or banter changes what the words seem to say.',
   },
   {
     num: '02',
-    title: 'Compare Literal vs. Real Intent',
-    text: 'Put the dictionary sentiment label right next to what fans in that thread actually mean so the mismatch is easy to spot.',
+    title: 'Compare the Tool vs. the Fans',
+    term: null,
+    text: 'Put the tool\'s good-or-bad label right next to what fans in that thread actually mean, so the mismatch is easy to spot.',
   },
   {
     num: '03',
-    title: 'Tag the Pragmatic Mechanism',
-    text: 'Label the speech act, conversational implicature, presupposition, or banter behind why the meaning flips.',
+    title: 'Name the Language Trick',
+    term: 'Pragmatic mechanism',
+    text: 'Label what\'s behind the flip: a hint, a joke, shared inside knowledge, or plain banter.',
   },
 ]
 
@@ -28,7 +31,7 @@ export function MethodBrief() {
             How It Works
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-900">
-            How I Put the Corpus Together
+            How I Built the Collection
           </h2>
         </div>
         <Link
@@ -51,6 +54,11 @@ export function MethodBrief() {
             <h3 className="text-lg font-semibold text-slate-900">
               {step.title}
             </h3>
+            {step.term && (
+              <p className="-mt-2 font-mono text-[11px] uppercase tracking-wider text-slate-500">
+                {step.term}
+              </p>
+            )}
             <p className="text-sm leading-relaxed text-slate-600">
               {step.text}
             </p>

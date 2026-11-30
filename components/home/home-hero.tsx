@@ -10,15 +10,15 @@ export function HomeHero() {
   const stats = [
     {
       value: `${SPORTSTWT_CORPUS.length} Posts`,
-      label: `3-League Corpus (${populatedCount}/${SPORTSTWT_CORPUS.length} Annotated)`,
+      label: `Real fan tweets (${populatedCount} explained so far)`,
     },
     {
       value: '3 Communities',
-      label: 'Soccer/Futbol, NBA & NFL Twitter',
+      label: 'Soccer, NBA & NFL Twitter',
     },
     {
-      value: '4 Categories',
-      label: 'Polysemy, MWEs, Blends & Valence Shifts',
+      value: '4 Types of Slang',
+      label: 'Double meanings, flipped words, hidden phrases & mashups',
     },
   ]
 
@@ -29,19 +29,20 @@ export function HomeHero() {
 
       <Container className="pb-16 pt-20 md:pb-20 md:pt-28">
         <p className="inline-flex items-center gap-2 border-b border-sky-300/50 pb-1 font-mono text-xs font-medium uppercase tracking-widest text-sky-300">
-          <span>LING 230 // Semantics, Pragmatics &amp; Discourse</span>
+          <span>LING 230 class project</span>
           <span>•</span>
-          <span>Sociolects</span>
+          <span>Sports Twitter</span>
         </p>
 
         <h1 className="mt-6 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-6xl">
-          Why NLP Tools Misunderstand {' '}
-          <span className="text-sky-300">Online Sports Discourse</span>
+          Why Computers Misread{' '}
+          <span className="text-sky-300">Sports Twitter</span>
         </h1>
 
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-blue-100">
-          Standard sentiment tools just look at individual words and match them to a basic positive or negative dictionary score. 
-          On here, you can see how banter, inside jokes, and context completely flip what fans actually mean across Soccer/Futbol, NBA, and NFL Twitter.
+          Most sentiment tools score each word as good or bad from a dictionary. But on sports
+          Twitter, banter, inside jokes, and the game itself flip what fans actually mean. See how
+          it plays out across Soccer, NBA, and NFL Twitter.
         </p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -49,13 +50,13 @@ export function HomeHero() {
             href="/playground/"
             className="inline-flex items-center justify-center gap-2 border border-white bg-white px-5 py-3 text-sm font-semibold text-[#0E1E5B] transition hover:bg-blue-50"
           >
-            Open Sentiment Playground →
+            Try the Playground →
           </Link>
           <Link
             href="/decoder/"
             className="inline-flex items-center justify-center gap-2 border border-blue-300/60 bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
           >
-            Explore Sociolect Decoder
+            Browse the Decoder
           </Link>
         </div>
 
@@ -71,11 +72,8 @@ export function HomeHero() {
         </dl>
 
         <p className="mt-8 max-w-3xl font-mono text-xs text-blue-300">
-          * Live UI prototype wired to{' '}
-          <code className="border border-blue-700 bg-blue-950 px-1.5 py-0.5 text-white">
-            SPORTSTWT_CORPUS
-          </code>{' '}
-          (3 active placeholders each for Soccer/Futbol, NBA, and NFL).
+          * Work in progress: {populatedCount} of {SPORTSTWT_CORPUS.length} posts explained so far.
+          More are added as the project grows.
         </p>
       </Container>
     </section>
