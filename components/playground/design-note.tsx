@@ -35,8 +35,8 @@ export function DesignNote() {
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-slate-800">
           {pick(
-            "Could a hand-built list of about 35 to 50 sports slang words help the tool read posts that people type in themselves? Reading slang automatically isn't built yet.",
-            'Automated community and pragmatic decoding is Planned. How far could a hand-curated sports slang lexicon of about 35 to 50 domain terms go in supporting reliable side-by-side comparisons on posts that people type themselves?'
+            "Can a short hand-built list of sports slang help the tool read posts that people type in themselves? The bottom panel tries this with a small list, and you can compare it with the basic tool. It only knows the slang on the list.",
+            'Automated community and pragmatic decoding is Planned. As a first test, the bottom panel runs a small hand-built sports slang list as a rewrite step before standard VADER. How far could a list like this go on posts that people type themselves, and where does it stop working?'
           )}
         </p>
         <p className="mt-2 text-sm leading-relaxed text-slate-800">

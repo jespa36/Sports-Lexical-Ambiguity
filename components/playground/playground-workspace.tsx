@@ -9,6 +9,7 @@ import { BaselinePanel } from './baseline-panel'
 import { DesignNote } from './design-note'
 import { ExampleList } from './example-list'
 import { SociolectPanel } from './sociolect-panel'
+import { TunedPanel } from './tuned-panel'
 import { TweetInput } from './tweet-input'
 import type { CommunityLens, PlaygroundResult } from './types'
 
@@ -64,6 +65,9 @@ export function PlaygroundWorkspace() {
           <div aria-live="polite" className="grid gap-4 md:grid-cols-2">
             <BaselinePanel result={result} />
             <SociolectPanel result={result} lens={lens} />
+            <div className="md:col-span-2">
+              <TunedPanel result={result} />
+            </div>
           </div>
         </div>
 
