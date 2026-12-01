@@ -47,7 +47,7 @@ export function AboutSection() {
             mean.
           </p>
           <p className="mt-4 text-base leading-relaxed text-slate-700">
-            So I built a small collection of real fan tweets. Each one is paired
+            This website showcases a collection of real fan tweets. Each one is paired
             with what the words literally say, what fans actually mean, and the
             specific language trick that fools the basic tool.
           </p>

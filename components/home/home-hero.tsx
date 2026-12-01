@@ -40,7 +40,7 @@ export function HomeHero() {
         </h1>
 
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-blue-100">
-          Most sentiment tools score each word as good or bad from a dictionary. But on sports
+          Many sentiment and Natural Language Processing tools score each word as good or bad from a dictionary. But on sports
           Twitter, banter, inside jokes, and the game itself flip what fans actually mean. See how
           it plays out across Soccer, NBA, and NFL Twitter.
         </p>

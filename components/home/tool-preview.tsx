@@ -38,7 +38,7 @@ export function ToolPreview() {
           </h2>
           <p className="mt-5 text-base leading-relaxed text-slate-700">
             The site has two main tools: the Decoder and the Playground. Use them
-            to see how a basic sentiment tool misreads slang and misses what is
+            to see how VADER, a basic sentiment tool misreads slang and misses what is
             really going on in a post.
           </p>
           <p className="mt-4 text-base leading-relaxed text-slate-700">
