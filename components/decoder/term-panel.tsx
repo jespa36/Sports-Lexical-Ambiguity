@@ -5,7 +5,7 @@ import { TriggerList } from '@/components/vader/trigger-list'
 import { formatCompound } from '@/lib/vader'
 import { CATEGORY_PLAIN, MECHANISM_PLAIN } from '@/lib/plain-language'
 import { useViewMode } from '@/lib/view-mode'
-import { NeuralReading } from '@/components/neural/neural-reading'
+//import { NeuralReading } from '@/components/neural/neural-reading'
 import { COMMUNITY_STYLES } from './community-styles'
 
 const LABEL = 'font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-500'
