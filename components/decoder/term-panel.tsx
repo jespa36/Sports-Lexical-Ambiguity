@@ -5,6 +5,7 @@ import { TriggerList } from '@/components/vader/trigger-list'
 import { formatCompound } from '@/lib/vader'
 import { CATEGORY_PLAIN, MECHANISM_PLAIN } from '@/lib/plain-language'
 import { useViewMode } from '@/lib/view-mode'
+import { NeuralReading } from '@/components/neural/neural-reading'
 import { COMMUNITY_STYLES } from './community-styles'
 
 const LABEL = 'font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-500'
@@ -85,6 +86,15 @@ export function TermPanel({
         <h4 className={LABEL}>{pick('Words the tool flagged', 'VADER trigger words')}</h4>
         <div className="mt-1.5 text-sm leading-relaxed text-slate-800">
           <TriggerList triggers={entry.vaderBaseline.triggers} />
+        </div>
+      </section>
+
+      <section>
+        <h4 className={LABEL}>
+          {pick('Neural model reading (offline)', 'Neural model reading (RoBERTa, precomputed)')}
+        </h4>
+        <div className="mt-1.5">
+          <NeuralReading entry={entry} intent={entry.nlpComparison.actualIntent} />
         </div>
       </section>
 

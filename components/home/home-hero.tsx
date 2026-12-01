@@ -40,23 +40,29 @@ export function HomeHero() {
         </h1>
 
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-blue-100">
-          Many sentiment and Natural Language Processing tools score each word as good or bad from a dictionary. But on sports
-          Twitter, banter, inside jokes, and the game itself flip what fans actually mean. See how
+          Many sentiment and Natural Language Processing tools score each word as good or bad from a dictionary. But sports Twitter operates as its own 
+          sociolect, where banter, inside jokes, and the game itself flip what fans actually mean. See how
           it plays out across Soccer, NBA, and NFL Twitter.
         </p>
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <Link
-            href="/playground/"
-            className="inline-flex items-center justify-center gap-2 border border-white bg-white px-5 py-3 text-sm font-semibold text-[#0E1E5B] transition hover:bg-blue-50"
+            href="/#sociolects"
+            className="inline-flex items-center justify-center gap-2 border border-blue-300/60 bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
           >
-            Try the Playground →
+            What Are Sociolects? ↓
           </Link>
           <Link
             href="/decoder/"
             className="inline-flex items-center justify-center gap-2 border border-blue-300/60 bg-transparent px-5 py-3 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10"
           >
             Browse the Decoder
+          </Link>
+          <Link
+            href="/playground/"
+            className="inline-flex items-center justify-center gap-2 border border-white bg-white px-5 py-3 text-sm font-semibold text-[#0E1E5B] transition hover:bg-blue-50"
+          >
+            Try the Playground →
           </Link>
         </div>
 
