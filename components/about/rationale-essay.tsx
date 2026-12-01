@@ -1,3 +1,6 @@
+import { SPORTSTWT_CORPUS, TARGET_ENTRIES, TARGET_PER_COMMUNITY } from '@/lib/corpus'
+import { TUNED_RULE_COUNT } from '@/lib/vader-tuned'
+
 export function RationaleEssay() {
   return (
     <article className="mx-auto max-w-4xl space-y-12 px-6 py-12">
@@ -5,11 +8,11 @@ export function RationaleEssay() {
       <div className="grid grid-cols-1 gap-6 border-y border-slate-200 py-6 md:grid-cols-2">
         <div>
           <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-            Option 2 Project
+            Option 2 Public Facing Artificat
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-700">
             Interactive Next.js website hosted on GitHub Pages, paired with this
-            rationale essay and final presentation.
+            rationale essay and presentation.
           </p>
         </div>
 
@@ -279,8 +282,9 @@ export function RationaleEssay() {
             Current Limitations
           </h3>
           <p>
-            Right now, the starter dataset has 9 tagged posts (3 per league) as
-            a baseline while I build toward a full 30-post set. Also, when
+            Right now, the dataset has {SPORTSTWT_CORPUS.length} tagged posts so
+            far, as a baseline while I build toward {TARGET_ENTRIES} posts (
+            {TARGET_PER_COMMUNITY} per league). Also, when
             visitors paste custom tweets into the Playground, a single text box
             can&rsquo;t see the live score, team rivalries, or reply thread
             that fans rely on to catch sarcasm or inside jokes.
@@ -290,11 +294,18 @@ export function RationaleEssay() {
             Future Extensions
           </h3>
           <p>
-            Expanding on this, the next step is growing the dataset to 30
-            balanced posts across all three leagues and testing a custom 35–50
-            word sports slang list to see how much adding domain terms fixes
-            VADER&rsquo;s blind spots—and which context-heavy jokes still
-            require reading the whole conversation.
+            Expanding on this, the next step is growing the dataset to{' '}
+            {TARGET_ENTRIES} balanced posts across all three leagues. The
+            Playground already includes a small sports slang list (about{' '}
+            {TUNED_RULE_COUNT} rules) that rewrites slang before VADER scores
+            it. I plan to test it on posts it was not written from, to see how
+            much domain terms fix VADER&rsquo;s blind spots and which
+            context-heavy jokes still require reading the whole conversation.
+          </p>
+          <p>
+            A further extension I have not built would run a neural sentiment
+            model live in the browser. That needs a download of roughly 126 MB,
+            so I left it out of the current site.
           </p>
         </div>
       </section>

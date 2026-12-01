@@ -1,5 +1,5 @@
 import { Section } from '@/components/layout/section'
-import { SPORTSTWT_CORPUS, TARGET_ENTRIES } from '@/lib/corpus'
+import { SPORTSTWT_CORPUS, TARGET_ENTRIES, TARGET_PER_COMMUNITY } from '@/lib/corpus'
 
 const LABEL = 'font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-500'
 
@@ -14,7 +14,7 @@ export function CorpusSampling() {
           <h3 className="text-base font-bold text-slate-900">What is sampled</h3>
           <p className="mt-2 text-sm leading-relaxed text-slate-800">
             The corpus draws on public social media posts from three fan communities: Soccer/Fútbol,
-            NBA, and NFL. The target is {TARGET_ENTRIES} annotated posts, about ten per community.{' '}
+            NBA, and NFL. The target is {TARGET_ENTRIES} annotated posts, {TARGET_PER_COMMUNITY} per community.{' '}
             {SPORTSTWT_CORPUS.length} are annotated so far, so the corpus is a work in progress.
           </p>
           <p className="mt-2 text-sm leading-relaxed text-slate-800">

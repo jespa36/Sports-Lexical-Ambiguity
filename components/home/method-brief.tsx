@@ -1,12 +1,13 @@
 import Link from 'next/link'
 import { Section } from '@/components/layout/section'
+import { TARGET_ENTRIES, TARGET_PER_COMMUNITY } from '@/lib/corpus'
 
 const STEPS = [
   {
     num: '01',
-    title: 'Collect 30 Real Fan Posts',
+    title: `Collect ${TARGET_ENTRIES} Real Fan Posts`,
     term: null,
-    text: '10 tweets each from Soccer, NBA, and NFL Twitter, where slang or banter changes what the words seem to say.',
+    text: `${TARGET_PER_COMMUNITY} tweets each from Soccer, NBA, and NFL Twitter, where slang or banter changes what the words seem to say.`,
   },
   {
     num: '02',
