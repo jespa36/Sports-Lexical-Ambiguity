@@ -302,11 +302,13 @@ export function RationaleEssay() {
             much domain terms fix VADER&rsquo;s blind spots and which
             context-heavy jokes still require reading the whole conversation.
           </p>
+          {/* Neural model extension temporarily omitted:
           <p>
             A further extension I have not built would run a neural sentiment
             model live in the browser. That needs a download of roughly 126 MB,
             so I left it out of the current site.
           </p>
+          */}
         </div>
       </section>
 

@@ -5,7 +5,6 @@ import { TriggerList } from '@/components/vader/trigger-list'
 import { formatCompound } from '@/lib/vader'
 import { CATEGORY_PLAIN, MECHANISM_PLAIN } from '@/lib/plain-language'
 import { useViewMode } from '@/lib/view-mode'
-//import { NeuralReading } from '@/components/neural/neural-reading'
 import { COMMUNITY_STYLES } from './community-styles'
 
 const LABEL = 'font-mono text-[11px] font-semibold uppercase tracking-widest text-slate-500'
@@ -89,6 +88,7 @@ export function TermPanel({
         </div>
       </section>
 
+      {/* Neural model reading temporarily disabled.
       <section>
         <h4 className={LABEL}>
           {pick('Neural model reading (offline)', 'Neural model reading (RoBERTa, precomputed)')}
@@ -97,6 +97,7 @@ export function TermPanel({
           <NeuralReading entry={entry} intent={entry.nlpComparison.actualIntent} />
         </div>
       </section>
+      */}
 
       <figure className="border-l-4 border-slate-300 bg-slate-50 p-3">
         <blockquote className="whitespace-pre-line text-sm leading-relaxed text-slate-800">
