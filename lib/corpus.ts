@@ -145,6 +145,63 @@ const CORPUS_INPUT: CorpusEntryInput[] = [
     },
   },
 
+  {
+    id: "soc-04",
+    community: "Soccer/Futbol",
+    tweetText: "jimmy never cook",
+    targetExpression: "cook",
+    context:
+      "Posted by a Barcelona/La Masia fan account (@StopThatXavii) replying to @jimmycooked_, who tweeted 'lamine has had a very poor game,' before @jimmycooked_ doubled down with 'he's had a bad game man.'",
+    tweetURL: "https://x.com/StopThatXavii/status/2127089100083908696",
+    category: "Lexical Ambiguity (Polysemy)",
+    secondaryCategories: ["Multi-Word Expression"],
+    literalMeaning:
+      "Saying that someone named Jimmy never prepares or cooks food.",
+    sociolectMeaning:
+      "Telling @jimmycooked_ that his football takes are always terrible and shouldn't be taken seriously, brushing off his criticism of Lamine Yamal without debating how Yamal actually played.",
+    pragmatics: {
+      primaryMechanism: "Banter / Face-threat",
+      secondaryMechanisms: ["In-group signaling", "Conversational Implicature"],
+      analysis:
+        "Instead of arguing about Lamine Yamal's performance on the pitch, @StopThatXavii flips the critic's own username (@jimmycooked_) straight into the insult 'jimmy never cook' to dismiss his credibility altogether. " +
+        "That plays on both sides of 'cook' in sports slang—'cooking' means playing great or having a smart take, while 'cooked' means washed up or completely wrong—and drops the third-person '-s' following AAVE grammar common on Football Twitter. " +
+        "You can see the register clash right after when @jimmycooked_ replies seriously with 'he's had a bad game man,' trying to pull a meme reply back into a normal match discussion.",
+    },
+    nlpComparison: {
+      actualIntent: "Sarcastic/Banter",
+      whyNLPFails:
+        "Standard sentiment tools strip out @mentions before scoring, erasing the wordplay tying @jimmycooked_ to 'jimmy never cook,' and read 'cook' as a literal kitchen verb instead of evaluative sports slang.",
+    },
+  },
+  {
+    id: "soc-05",
+    community: "Soccer/Futbol",
+    tweetText:
+      "The way Bellingham fans and footy larpers were talking about Messi prior to this game this belt was needed",
+    targetExpression: "belt / footy larpers",
+    context:
+      "Posted by a Lionel Messi supporter (@Trentisballin) quote-tweeting @Anghkooey_ ('Forever grateful to Leo for putting this rat in his place…') after Messi defeated Jude Bellingham in a high-stakes match, with @Trentisballin pulling up old July receipts on a quiet Bellingham fan and @LeoJuks celebrating the 'most gutting late game comeback possible.'",
+    category: "Lexical Ambiguity (Polysemy)",
+    secondaryCategories: ["Multi-Word Expression", "Valence Inversion"],
+    literalMeaning:
+      "Saying a leather waist strap was required because of how fans and live-action roleplayers spoke about Messi before a game.",
+    sociolectMeaning:
+      "Gloating that Messi's dominant win ('belt,' short for 'belt to ass') was a well-deserved humbling for Bellingham fans and fake soccer fans ('footy larpers') who talked trash before kickoff.",
+    pragmatics: {
+      primaryMechanism: "Banter / Face-threat",
+      secondaryMechanisms: ["In-group signaling", "Conversational Implicature"],
+      analysis:
+        "Here, @Trentisballin is taking a victory lap after Messi beat Bellingham, calling out rival fans who talked trash before the match. " +
+        "On Football Twitter, 'belt' is clipped shorthand for 'belt to ass'—meaning a one-sided beating or humbling—while 'footy larpers' dismisses rival posters as fake fans who only pretend to watch the sport. " +
+        "The rest of the thread piles on with classic platform banter: quoting @Anghkooey_ calling Bellingham a 'rat,' pulling up old July 'receipts' to mock an account that went silent after the loss, and @LeoJuks using 'gutting' (meaning emotionally crushing for the other side) to celebrate a thrilling late comeback.",
+    },
+    nlpComparison: {
+      actualIntent: "Sarcastic/Banter",
+      whyNLPFails:
+        "Standard sentiment models read 'belt' as a literal piece of clothing, treat 'larpers' as out-of-vocabulary gaming jargon, and miss both the 'belt to ass' slang and the cross-post receipt-pulling gloating.",
+    },
+  },
+
 
   // ================= NBA (3 Active) =================
   {
@@ -230,6 +287,92 @@ const CORPUS_INPUT: CorpusEntryInput[] = [
         "Standard sentiment models immediately flag the profanity 'fuckery' as negative and miss both the valence inversion and the callback to the 2015 LeBron tweet.",
     },
   },
+  {
+    id: "nba-04",
+    community: "NBA",
+    tweetText: "Include CJ McCollum in there too he seeing the red gates",
+    targetExpression: "seeing the red gates",
+    context:
+      "Posted by a Miami Heat fan (@BammisBurner) replying to a viral joke (@lectyres) that Heat arena flames startling NBA Commissioner Adam Silver were 'a preview of his fate,' sparking ironic replies defending 'my President' (@SAKEandMIYAZAKI) and joking he's ending up 'below hell' (@NotVonk).",
+    tweetURL: "https://x.com/BammisBurner/status/2127548016747798685",
+    category: "Multi-Word Expression",
+    secondaryCategories: ["Lexical Ambiguity (Polysemy)"],
+    literalMeaning:
+      "Putting NBA player CJ McCollum in some unnamed spot while he looks at red gates.",
+    sociolectMeaning:
+      "Saying former NBPA President CJ McCollum deserves to go to hell right alongside Adam Silver because fans blame both of them for the strict 2023 CBA 'second apron' salary cap rules that broke up contending teams.",
+    pragmatics: {
+      primaryMechanism: "In-group signaling",
+      secondaryMechanisms: ["Conversational Implicature", "Banter / Face-threat"],
+      analysis:
+        "To get why CJ McCollum is dragged into a joke about Adam Silver, you have to know NBA labor politics—fans (especially big-market Heat fans) blame McCollum's time as NBPA President and his role in the 2023 CBA for the restrictive second-apron cap rules. " +
+        "Here, @BammisBurner flips the familiar 'pearly gates' (heaven) idiom into 'red gates' (hell) to extend the parent tweet's hellfire setup, uses AAVE zero-copula grammar ('he seeing'), and leans on 'in there' pointing back to the original post. " +
+        "Replies below keep the bit going through ironic political loyalty ('Don't speak on my President') and escalating hyperbole ('going to end up below hell').",
+    },
+    nlpComparison: {
+      actualIntent: "Sarcastic/Banter",
+      whyNLPFails:
+        "Standard sentiment tools read 'red gates' as literal neutral nouns and lack the NBA CBA context linking CJ McCollum to Adam Silver or the parent tweet's hellfire joke.",
+    },
+  },
+  {
+    id: "nba-05",
+    community: "NBA",
+    tweetText: "Asked Joe FC to get off his shot in high leverage",
+    targetExpression: "Joe FC / high leverage",
+    context:
+      "Posted by a Philadelphia 76ers/Jared McCain fan (@abditmr) pairing the caption with a clip of Thunder guard Isaiah Joe struggling to create a shot under pressure, firing back after an OKC/SGA fan (@pilgeousx) quoted their October 'bum McCain FC never loses' post with 'Not u,' and drawing Thunder fan deflections about Philly losing to the Bucks.",
+    tweetURL: "https://x.com/abditmr/status/2127548016747798685",
+    category: "Lexical Ambiguity (Polysemy)",
+    secondaryCategories: ["Multi-Word Expression"],
+    literalMeaning:
+      "Asking a soccer club named Joe to fire a firearm or take a photograph under financial or mechanical force.",
+    sociolectMeaning:
+      "Mocking Isaiah Joe's fanbase by sarcastically expecting a catch-and-shoot role player to create his own basket in crunch-time playoff-style possessions.",
+    pragmatics: {
+      primaryMechanism: "Banter / Face-threat",
+      secondaryMechanisms: ["In-group signaling", "Conversational Implicature"],
+      analysis:
+        "This clapback sits inside a multi-tweet player-stan rivalry where @abditmr is firing back at an OKC fan account (@pilgeousx) that pulled up an October receipt ('bum McCain FC never loses'—where 'bum' is used ironically as a badge of pride for Jared McCain fans) with a blunt two-word dismissal ('Not u'). " +
+        "Adding 'FC' (borrowed from soccer's Football Club to mean Fan Club) frames Isaiah Joe's supporters as their own mock club, while weaponizing basketball analytics jargon ('high leverage' for high-stakes late possessions) makes the roast hit harder because Joe is known as a catch-and-shoot specialist rather than an on-ball creator. " +
+        "Thunder fans in the replies immediately pivot to scoreboard deflection ('ur team Losing to the bucks and u chatting to us abt high leverage'), showing how NBA Twitter arguments shift from individual player flaws to team records.",
+    },
+    nlpComparison: {
+      actualIntent: "Sarcastic/Banter",
+      whyNLPFails:
+        "Standard sentiment models contain zero negative trigger words here—reading 'leverage' in a financial or physical sense, 'FC' as soccer, and missing the sarcastic punchline carried by the attached lowlight clip and Isaiah Joe's role-player reputation.",
+    },
+  },
+  {
+    id: "nba-06",
+    community: "NBA",
+    tweetText: "BONES HYLAND DROPPED DENI ADVIJA 😭😭😭",
+    targetExpression: "DROPPED / 😭😭😭",
+    context:
+      "Posted by a basketball highlight/parody aggregator (@BrickCenter_) sharing a clip of guard Bones Hyland crossing over forward Deni Avdija onto the floor, sparking replies predicting Hyland is '2 weeks away from a nuke' (@Its_Jack__), calling it a 'Flop of doom💀' (@SotaMillz5), and joking he 'Made Him Touch Earth 😆' (@RealOverFake419).",
+    tweetURL: "https://x.com/BrickCenter_/status/2128006728616951977",
+    category: "Valence Inversion",
+    secondaryCategories: ["Lexical Ambiguity (Polysemy)"],
+    literalMeaning:
+      "Physically throwing or letting someone fall onto the ground while sobbing loudly.",
+    sociolectMeaning:
+      "Breaking a defender's ankles with a crossover move so badly they fall to the court, paired with crying emojis used as hysterical laughter and hype.",
+    pragmatics: {
+      primaryMechanism: "Speech Act",
+      secondaryMechanisms: ["In-group signaling", "Banter / Face-threat"],
+      analysis:
+        "Here, @BrickCenter_ uses all-caps and 'DROPPED' as an excited speech act of hype—in basketball slang, 'dropping' a defender means making them fall with a dribble move rather than any actual physical hit. " +
+        "The crying emojis ('😭😭😭') flip from sadness into uncontrollable laughter and shock, which is standard across NBA Twitter whenever a highlight turns embarrassing for the defender. " +
+        "The replies show how fans immediately spin the clip in opposite directions using apocalyptic exaggeration—either hyping Hyland as '2 weeks away from a nuke' (an explosive breakout scoring game) or pushing back that Avdija sold a 'Flop of doom💀' since he's way bigger than Hyland.",
+    },
+    nlpComparison: {
+      actualIntent: "Positive",
+      whyNLPFails:
+        "Standard sentiment models read 'DROPPED' as physical harm or failure and score '😭😭😭' as strong sadness, missing both the basketball ankle-breaker meaning and the emoji shift to laughter and hype.",
+    },
+  },
+  
+
 
   // ================= NFL (3 Active) =================
   {
@@ -312,6 +455,60 @@ const CORPUS_INPUT: CorpusEntryInput[] = [
       actualIntent: "Sarcastic/Banter",
       whyNLPFails:
         "Standard sentiment tools read 'suspending' as a straightforward disciplinary news update and miss both the scare-quote irony around an IR suspension and the visual joke of faking effort for a high-five.",
+    },
+  },
+   {
+    id: "nfl-04",
+    community: "NFL",
+    tweetText: "fuck he so cold",
+    targetExpression: "fuck he so cold",
+    context:
+      "Posted by a Seattle Seahawks fan (@NotLikeRuss) reacting to an @NFL highlight clip during a November 15, 2026 Chiefs vs. 49ers game, with replies calling out 'chain dangling aura' and hyping a potential Super Bowl rematch.",
+    tweetURL: "https://x.com/NotLikeRuss/status/2122071528338776198",
+    category: "Lexical Ambiguity (Polysemy)",
+    literalMeaning:
+      "Having a low temperature or lacking warmth/emotion.",
+    sociolectMeaning:
+      "Effortlessly skilled, composed under pressure, and stylish during a big play.",
+    pragmatics: {
+      primaryMechanism: "In-group signaling",
+      secondaryMechanisms: ["Speech Act", "Conversational Implicature"],
+      analysis:
+        "Here, 'fuck he so cold' is a straight-up speech act of praise—even though @NotLikeRuss is a Seahawks fan, they're giving props to a Chiefs play against Seattle's division rival, the 49ers. " +
+        "Replies adding 'chain dangling aura' and 'See you in the bowl' lean into shared Sports Twitter slang where 'aura' means cool presence and swagger, while temporary Seahawks–Chiefs solidarity against San Francisco sets up banter around a possible Super Bowl matchup.",
+    },
+    nlpComparison: {
+      actualIntent: "Positive",
+      whyNLPFails:
+        "Standard sentiment tools flag 'fuck' and read 'cold' as negative or literal temperature, missing the slang shift to 'smooth/skilled' and the cross-fanbase hype against a rival team.",
+    },
+  },
+  {
+    id: "nfl-05",
+    community: "NFL",
+    tweetText:
+      "Bears having the toughest schedule will make them the most battle-tested team come playoffs.",
+    targetExpression: "battle-tested",
+    context:
+      "Posted by a Chicago Bears fan account (@BearsShowYo) reframing a brutal late-season stretch as playoff preparation alongside an embedded locker-room speech clip ('back to zero and zero', 'we with all the smoke and we ain't ducking no fades'), drawing replies welcoming the grind so the team doesn't 'take the foot off the gas.'",
+    category: "Multi-Word Expression",
+    secondaryCategories: ["Valence Inversion"],
+    literalMeaning:
+      "Enduring military combat or harsh physical trials before entering a tournament.",
+    sociolectMeaning:
+      "Sharpened and prepared for high-pressure playoff football because the team already survived elite regular-season opponents.",
+    pragmatics: {
+      primaryMechanism: "Speech Act",
+      secondaryMechanisms: ["In-group signaling", "Conversational Implicature"],
+      analysis:
+        "Instead of complaining about a brutal late-season stretch, @BearsShowYo spins the difficulty into a badge of confidence—arguing that tough matchups now are what make a team ready for January. " +
+        "That optimism gets reinforced by the attached locker-room clip ('back to zero and zero,' 'we with all the smoke and we ain't ducking no fades'), where athletic slang turns confrontational words like 'smoke' and 'fades' into fearless swagger rather than literal hostility. " +
+        "Replies underneath match that same mindset through sports idioms ('take the foot off the gas') and inverted syntax ('Wouldn't want it any other way'), showing collective fanbase buy-in.",
+    },
+    nlpComparison: {
+      actualIntent: "Positive",
+      whyNLPFails:
+        "Standard sentiment tools weigh 'toughest' and combat imagery like 'battle-tested' as struggle or difficulty—and completely miss the swagger in the attached locker-room audio—reading an optimistic hype post as neutral or mixed.",
     },
   },
   
