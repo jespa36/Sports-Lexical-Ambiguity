@@ -1,0 +1,88 @@
+{
+  "model": "Xenova/twitter-roberta-base-sentiment-latest",
+  "dtype": "q8",
+  "generatedAt": "2026-12-01T07:18:47.345Z",
+  "labels": {
+    "nba-01": {
+      "text": "Silver glazing us nonstop 😭😭😭",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.3143,
+        "neutral": 0.4716,
+        "positive": 0.2141
+      }
+    },
+    "nba-02": {
+      "text": "Coworker FC just called LeBron “bronze” to my face\nTime to get an HR meeting",
+      "label": "negative",
+      "scores": {
+        "negative": 0.4843,
+        "neutral": 0.4759,
+        "positive": 0.0398
+      }
+    },
+    "nba-03": {
+      "text": "Lebron MVP chants in Orlando at 42. This fuckery is forever.",
+      "label": "negative",
+      "scores": {
+        "negative": 0.8206,
+        "neutral": 0.1498,
+        "positive": 0.0296
+      }
+    },
+    "nfl-01": {
+      "text": "Jalen just threw a Wawa Hoagiefest what the fuck",
+      "label": "negative",
+      "scores": {
+        "negative": 0.7955,
+        "neutral": 0.1881,
+        "positive": 0.0164
+      }
+    },
+    "nfl-02": {
+      "text": "226 bookmarks bears fc getting ready to blitz someone whose a fan of a team that has red40 liquid iv mckinstry as cb1",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.0444,
+        "neutral": 0.8039,
+        "positive": 0.1517
+      }
+    },
+    "nfl-03": {
+      "text": "The NFL \"suspending\" Puka Nacua while he's on IR",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.2388,
+        "neutral": 0.7469,
+        "positive": 0.0142
+      }
+    },
+    "soc-01": {
+      "text": "wearing my barça rain jacket and someone said visca barça to me",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.0526,
+        "neutral": 0.8315,
+        "positive": 0.1159
+      }
+    },
+    "soc-02": {
+      "text": "CITY washed\nBayern injury crisis\nPSG injury crisis\nBarca are bottlers\nArsenal's attack is trash..",
+      "label": "negative",
+      "scores": {
+        "negative": 0.8698,
+        "neutral": 0.1184,
+        "positive": 0.0118
+      }
+    },
+    "soc-03": {
+      "text": "Cubarsí giving us an early trailer of what's going to happen in UCL KOs",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.0157,
+        "neutral": 0.9206,
+        "positive": 0.0637
+      }
+    }
+  }
+}
