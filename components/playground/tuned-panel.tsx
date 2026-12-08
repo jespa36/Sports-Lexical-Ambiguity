@@ -93,7 +93,7 @@ export function TunedPanel({ result }: { result: PlaygroundResult }) {
               <TriggerList triggers={data.tuned.vader.triggers} />
             </Field>
 
-            {/* Neural model reading temporarily disabled.
+            { Neural model reading temporarily disabled.
             <Field label={pick('Neural model (offline)', 'Neural model reading (precomputed)')}>
               {result.status === 'matched' ? (
                 <NeuralReading
@@ -109,7 +109,7 @@ export function TunedPanel({ result }: { result: PlaygroundResult }) {
                 </span>
               )}
             </Field>
-            */}
+            {'}'}
 
             {result.status === 'matched' && (
               <Field label={pick('What fans mean', 'Annotated intent')}>
