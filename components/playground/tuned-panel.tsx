@@ -93,23 +93,6 @@ export function TunedPanel({ result }: { result: PlaygroundResult }) {
               <TriggerList triggers={data.tuned.vader.triggers} />
             </Field>
 
-            { Neural model reading temporarily disabled.
-            <Field label={pick('Neural model (offline)', 'Neural model reading (precomputed)')}>
-              {result.status === 'matched' ? (
-                <NeuralReading
-                  entry={result.entry}
-                  intent={result.entry.nlpComparison.actualIntent}
-                />
-              ) : (
-                <span className="text-sm text-slate-600">
-                  {pick(
-                    "Only the preset posts have a neural reading. Typed posts aren't scored, because that would mean a big model download in your browser.",
-                    'Saved readings exist for corpus posts only. Live in-browser scoring of typed posts is not built (it would need a download of roughly 126 MB).'
-                  )}
-                </span>
-              )}
-            </Field>
-            {'}'}
 
             {result.status === 'matched' && (
               <Field label={pick('What fans mean', 'Annotated intent')}>
