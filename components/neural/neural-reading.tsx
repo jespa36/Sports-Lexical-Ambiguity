@@ -4,6 +4,7 @@ import type { FanIntent } from '@/lib/corpus'
 import { getNeuralLabel, NEURAL_MODEL_NAME, type NeuralSentiment } from '@/lib/neural'
 import { useViewMode } from '@/lib/view-mode'
 
+
 const TITLE_CASE: Record<NeuralSentiment, string> = {
   negative: 'Negative',
   neutral: 'Neutral',

@@ -1,7 +1,7 @@
 {
   "model": "Xenova/twitter-roberta-base-sentiment-latest",
   "dtype": "q8",
-  "generatedAt": "2026-12-01T07:18:47.345Z",
+  "generatedAt": "2026-12-08T22:40:23.459Z",
   "labels": {
     "nba-01": {
       "text": "Silver glazing us nonstop 😭😭😭",
@@ -28,6 +28,33 @@
         "negative": 0.8206,
         "neutral": 0.1498,
         "positive": 0.0296
+      }
+    },
+    "nba-04": {
+      "text": "Include CJ McCollum in there too he seeing the red gates",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.0401,
+        "neutral": 0.8612,
+        "positive": 0.0987
+      }
+    },
+    "nba-05": {
+      "text": "Asked Joe FC to get off his shot in high leverage",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.0343,
+        "neutral": 0.905,
+        "positive": 0.0607
+      }
+    },
+    "nba-06": {
+      "text": "BONES HYLAND DROPPED DENI ADVIJA 😭😭😭",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.3572,
+        "neutral": 0.5617,
+        "positive": 0.0811
       }
     },
     "nfl-01": {
@@ -57,6 +84,24 @@
         "positive": 0.0142
       }
     },
+    "nfl-04": {
+      "text": "fuck he so cold",
+      "label": "negative",
+      "scores": {
+        "negative": 0.8396,
+        "neutral": 0.1407,
+        "positive": 0.0197
+      }
+    },
+    "nfl-05": {
+      "text": "Bears having the toughest schedule will make them the most battle-tested team come playoffs.",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.1671,
+        "neutral": 0.6323,
+        "positive": 0.2007
+      }
+    },
     "soc-01": {
       "text": "wearing my barça rain jacket and someone said visca barça to me",
       "label": "neutral",
@@ -82,6 +127,24 @@
         "negative": 0.0157,
         "neutral": 0.9206,
         "positive": 0.0637
+      }
+    },
+    "soc-04": {
+      "text": "jimmy never cook",
+      "label": "negative",
+      "scores": {
+        "negative": 0.5074,
+        "neutral": 0.4494,
+        "positive": 0.0432
+      }
+    },
+    "soc-05": {
+      "text": "The way Bellingham fans and footy larpers were talking about Messi prior to this game this belt was needed",
+      "label": "neutral",
+      "scores": {
+        "negative": 0.2269,
+        "neutral": 0.6772,
+        "positive": 0.0959
       }
     }
   }
