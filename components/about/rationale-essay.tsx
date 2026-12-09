@@ -43,19 +43,30 @@ export function RationaleEssay() {
             Project Overview
           </h3>
           <p>
-            When we first talked about lexical ambiguity earlier in the
-            semester, I immediately thought about how everyday words flip meaning
-            in online sports threads. Words like &ldquo;cook,&rdquo;
+            Earlier this semester we talked about lexical ambiguity and I immediately saw the connection of how this occurs frequently on Sports Twitter. Words like &ldquo;cook,&rdquo;
             &ldquo;sell,&rdquo; and &ldquo;fried&rdquo; don&rsquo;t mean the
-            same thing during a live game as they do in a kitchen—they depend on
+            same thing during a live game as they do in other contexts, they depend on other factos such as 
             who is posting, who they&rsquo;re talking to, and what just happened
-            on the field or court. I built{" "}
+            on the field or court. I created{" "}
             <strong className="font-semibold text-slate-900">
               Sports-Lexical-Ambiguity
             </strong>{" "}
-            on GitHub Pages to compare how NBA, NFL, and Soccer/Fútbol Twitter
+            on GitHub Pages to really get a deeper look into Sports Twitter discourse, specifically I compare how NBA, NFL, and Soccer/Fútbol Twitter
             communities use these terms and to show where standard sentiment
-            tools misread them.
+            tools misread them. 
+          </p>
+
+          <h3 className="pt-2 text-lg font-semibold text-slate-900">
+            Motivation
+          </h3>
+          <p>
+            To add onto how I got this initial idea, since I am a CS and Lingustics Major, this project gave me the chance to finally connect both areas that I have been studying.
+            I do learn alot by reading and lectures, but for me the best way that I learn and understand new material is through hands on experience or interactive work.
+            Developing this interactive website has allowed for me to get a better understanding of the Linguistic side of my major. An essay could show and explain that a sentiment scorer got a 
+            tweet wrong but by having an interactive portion allows for other people to 
+            people to test examples themselves and see the mismatch happen on
+            the spot. Hosting it on GitHub Pages also keeps the live site and
+            the TypeScript dataset open so any viewers can see the overall process and backend parts of the project.
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
@@ -130,19 +141,31 @@ export function RationaleEssay() {
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
-            Rationale for Format
+            Why this Format
           </h3>
           <p>
-            A regular essay can tell you that a sentiment score got a tweet
-            wrong, but creating an interactive website fits because it allows
-            people to test examples themselves and see the mismatch happen on
-            the spot. Hosting it on GitHub Pages also keeps the live site and
-            the TypeScript dataset open so classmates, professors, and
-            recruiters can inspect how everything works under the hood.
+            An academic paper is a good way of explaining and describing the idea just like lectures are, 
+            but when it comes to learning and making these concepts click it's also necessary to get hands-on experience applying or seeing it. 
+            Especially for people who are not involved with or don’t study linguistics. 
+            Developing an interactive website fits because it lets users test out how lexical and pragmatic cues interact in real time. Instead of just reading examples on a page, 
+            visitors can switch between sports communities, compare the baseline sentiment outputs against the actual fan intent, and explore specific linguistic features across real fan posts. 
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Academic Grounding &amp; Research
+          </h3>
+          <h3 className="pt-2 text-lg font-semibold text-slate-900">
+            Literal Baseline Bias in Sports Discourse
+          </h3>
+          <p>
+            Standard sentiment tools like VADER, evaluate and process text primarily through static word polarity and context stripped lexicons (Hutto & Gilbert, 2014), and readers outside a community also rely on standard dictionary meanings. When either encounters online sports discourse, 
+            that baseline and approach breaks down. In social media everyday common words that do carry negative or neutral connotations in standard English completely take on different meanings. This is especially prevalent in these three specific communities, 
+            for example often after a player has a good performance or does something impressive users will make posts with terms such as “cold”, or “cooking” to signal high praise, shock and even humor. A basic sentiment tool flags it as negative whereas within the community people pick up on what’s actually meant through 
+            conversational implicature, the gap between what is literally said and what is implicated (Grice 1975) as well as stancetaking where speakers evaluate something that positions themselves with others in the group (Du Bois, 2007).  Many online communities operate this way and it 
+            directly causes a breakdown because standard NLP tools are primarily trained on formal, edited text leaving them unequipped to understand the constantly evolving vernacular used in these communities (Eisenstein, 2013), which leads to NLP systems and tools developing biases.
+          </p>
+          <h3 className="pt-2 text-lg font-semibold text-slate-900">
+            Linguistic &amp; NLP Grounding
           </h3>
           <p>
             This project connects word meaning and word structure with how
@@ -302,13 +325,12 @@ export function RationaleEssay() {
             much domain terms fix VADER&rsquo;s blind spots and which
             context-heavy jokes still require reading the whole conversation.
           </p>
-          {/* Neural model extension temporarily omitted:
+          Neural model extension temporarily omitted:
           <p>
             A further extension I have not built would run a neural sentiment
             model live in the browser. That needs a download of roughly 126 MB,
             so I left it out of the current site.
-          </p>
-          */}
+          </p>        
         </div>
       </section>
 
