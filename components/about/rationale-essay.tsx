@@ -84,9 +84,9 @@ export function RationaleEssay() {
               <strong className="font-semibold text-slate-900">
                 Sentiment Playground (/playground/):
               </strong>{" "}
-              Lets visitors pick sample tweets or paste their own sports posts
-              to test them out with VADER right in the browser and see why the
-              score comes back neutral or backwards.
+              Lets visitors pick sample tweets or paste their own sports posts and compare them with standard VADER, 
+              a slang adapter version that rewrites a short list of sports terms before giving a score. The preset post examples also display
+              a precomputer Twitter-trained neural model(RoBERTa) as an extra comparison.
             </li>
             <li>
               <strong className="font-semibold text-slate-900">
@@ -142,15 +142,15 @@ export function RationaleEssay() {
             Literal Baseline Bias in Sports Discourse
           </h3>
           <p>
-            Standard sentiment analysis models like VADER, evaluate and process text primarily through static word polarity and context stripped lexicons (Hutto & Gilbert, 2014), similar to how readers outside a community default to standard dictionary meanings. 
-            Online sports discourse exposes the limitations of both appraoches.
-            that baseline and approach breaks down. In social media everyday common words that do carry negative or neutral connotations in standard English completely 
-            take on different meanings. This is especially prevalent in these three specific communities, 
-            For example often after a player has a good performance or does something impressive users will make posts with terms such as “cold”, or “cooking” to signal high praise, 
-            despite standard A basic sentiment tool flags it as negative or neutral tone. A lexicon based classifier processes surface text without pragmatic context, it continuously misclassifies these
-            tokens, where as group memebers understand the intended meaning through conversational implicature, the gap between what is literally said and 
-            what is implicated (Grice 1975) as well as through stancetaking where speakers evaluate something that positions themselves with others in the group (Du Bois, 2007). This dynamic displays a more broad structural constraint in NLP. 
-            Standard models are trained primarily on formal, edited corpora and struggle to translate rapidly evoling online vernacular(Eisenstein, 2013). This results in unreliable translation outputs for the speech communitities involved in the discourse. 
+            Standard sentiment analysis models like VADER evaluate text primarily through 
+            static word polarity and context-stripped lexicons (Hutto & Gilbert, 2014), much as readers outside a community default to standard dictionary meanings. 
+            Online sports discourse exposes the limits of both approaches. After a player does something impressive, fans often post terms such as "cold" or "cooking" to signal high praise, even though standard English treats these words as negative or neutral. 
+            A lexicon-based classifier processes surface text without pragmatic context, so it misclassifies these tokens, while group members understand the intended meaning through conversational implicature, 
+            the gap between what is literally said and what is implicated (Grice, 1975). They also rely on stance taking, where speakers evaluate something and position themselves with others in the group (Du Bois, 2007). 
+          </p>
+          <p>
+            This relates to the broader constraint in NLP where standard models are trained primarily on formal, edited text and struggle with the rapidly evolving online vernacular (Eisenstein, 2013), 
+            which can make their outputs unreliable for the communities involved.
           </p>
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Linguistic &amp; NLP Grounding
@@ -196,12 +196,9 @@ export function RationaleEssay() {
             Target Audience
           </h3>
           <p>
-            The primary audience is sports fans who are already part of NBA,
-            NFL, and Soccer/Fútbol Twitter—or just getting used to the slang—as
+            The primary audience is targeted towards sports fans, especially those who are already part of NBA,
+            NFL, and Soccer/Fútbol Twitter communites but also includes anyone interested in sports discourse, as
             well as Computer Science and Linguistics students interested in NLP.
-            Since I&rsquo;m linking this repo on my GitHub and resume,
-            recruiters and hiring managers are a secondary audience who can test
-            the live site and check my code.
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
@@ -220,16 +217,16 @@ export function RationaleEssay() {
               <strong className="font-semibold text-slate-900">
                 Test Posts in the Playground:
               </strong>{" "}
-              Click any sample tweet or type your own sports post into the box
-              to see VADER&rsquo;s word-by-word score right next to the
-              context-aware reading.
+              Click any sample tweet or type your own post into the box
+              the press compare to see standard VADER&rsquo;s score next to the slang-adapted score. Typed posts 
+              get both VADER score readings but only the preset posts show the Twitter-trained models reading.
             </li>
             <li>
               <strong className="font-semibold text-slate-900">
                 Check Findings &amp; Methodology:
               </strong>{" "}
               Visit the Findings and Method pages to see how often VADER misses
-              the mark in our starter set and how each post is formatted in
+              the mark in the current corpus and how each post is formatted in
               TypeScript.
             </li>
           </ol>
@@ -283,9 +280,9 @@ export function RationaleEssay() {
             <li>
               <strong className="font-semibold text-slate-900">Annotation scope:</strong>{" "}
               Pragmatic and discourse analyses are available only for posts in
-              the annotated corpus. For other user-submitted posts, the
+              the annotated corpus. For other user submitted posts, the
               Playground calculates sentiment scores but cannot automatically
-              infer community-specific intent, implicature, or other pragmatic
+              infer community specific intent, implicature, or other pragmatic
               cues.
             </li>
             <li>
@@ -296,8 +293,9 @@ export function RationaleEssay() {
             </li>
             <li>
               <strong className="font-semibold text-slate-900">Neural model availability:</strong>{" "}
-              A live neural sentiment model is not included because it would
-              require a download of roughly 126 MB.
+              Neural readings for the preset posts were generated offline with a Twitter-trained model (twitter-roberta-base-sentiment-latest) 
+              and are shown as an extra reference. It would be possible to run the model live in the browser, but that would require around a 126 MB download. The model also only 
+              labels posts as Positive, Neutral, or Negative, so it cannot match the Sarcastic/Banter intent in the annotated corpus.
             </li>
           </ol>
 
@@ -326,8 +324,7 @@ export function RationaleEssay() {
             </li>
             <li>
               <strong className="font-semibold text-slate-900">Explore a lighter neural model:</strong>{" "}
-              Look into options for adding neural sentiment comparisons without
-              requiring a roughly 126 MB in-browser download.
+              Look into and test other, lighter neural models that could be run live in the browser.
             </li>
           </ol>
         </div>
@@ -345,6 +342,22 @@ export function RationaleEssay() {
         </header>
 
         <div className="space-y-3 pl-6 -indent-6 text-sm leading-relaxed text-slate-700">
+          <p>
+            Du Bois, J. W. (2007). The stance triangle. In R. Englebretson
+            (Ed.),{" "}
+            <em className="italic">
+              Stancetaking in discourse: Subjectivity, evaluation, interaction
+            </em>{" "}
+            (pp. 139–182). John Benjamins Publishing Company.{" "}
+            <a
+              href="https://doi.org/10.1075/pbns.164.07du"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://doi.org/10.1075/pbns.164.07du
+            </a>
+          </p>
           <p>
             Eisenstein, J. (2013). What to do about bad language on the
             internet. In{" "}
@@ -369,6 +382,24 @@ export function RationaleEssay() {
               Media
             </em>
             , 8(1), 216–225.
+          </p>
+          <p>
+            Sag, I. A., Baldwin, T., Bond, F., Copestake, A., &amp; Flickinger,
+            D. (2002). Multiword expressions: A pain in the neck for NLP. In A.
+            Gelbukh (Ed.),{" "}
+            <em className="italic">
+              Computational linguistics and intelligent text processing
+              (CICLing 2002)
+            </em>{" "}
+            (pp. 1–15). Springer.{" "}
+            <a
+              href="https://doi.org/10.1007/3-540-45715-1_1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://doi.org/10.1007/3-540-45715-1_1
+            </a>
           </p>
         </div>
       </section>
