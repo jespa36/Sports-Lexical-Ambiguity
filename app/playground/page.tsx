@@ -18,7 +18,7 @@ export default function PlaygroundPage() {
         }
         title={
           <span className="text-3xl font-bold tracking-tight text-slate-900 md:text-4xl">
-            <ViewText casual="The basic tool vs. what fans mean" linguistic="VADER vs. what fans mean" />
+            <ViewText casual="The Basic Tool vs. What Fans Mean" linguistic="VADER vs. What Fans Mean" />
           </span>
         }
       >

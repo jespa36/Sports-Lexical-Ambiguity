@@ -8,7 +8,7 @@ export function RationaleEssay() {
       <div className="grid grid-cols-1 gap-6 border-y border-slate-200 py-6 md:grid-cols-2">
         <div>
           <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-            Option 2 Public Facing Artificat
+            Option 2 Public Facing Artifact
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-slate-700">
             Interactive Next.js website hosted on GitHub Pages, paired with this
@@ -31,10 +31,10 @@ export function RationaleEssay() {
       <section className="space-y-6">
         <header>
           <span className="font-mono text-xs uppercase tracking-wider text-emerald-700">
-            01 // Artifact Description
+            // Artifact Description
           </span>
           <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900">
-            1. Artifact Description
+            Artifact Description
           </h2>
         </header>
 
@@ -85,15 +85,15 @@ export function RationaleEssay() {
                 Sentiment Playground (/playground/):
               </strong>{" "}
               Lets visitors pick sample tweets or paste their own sports posts and compare them with standard VADER, 
-              a slang adapter version that rewrites a short list of sports terms before giving a score. The preset post examples also display
-              a precomputer Twitter-trained neural model(RoBERTa) as an extra comparison.
+              a slang-adapted version that rewrites a short list of sports terms before giving a score. The preset post examples also display
+              a precomputed Twitter-trained neural model (RoBERTa) as an extra comparison.
             </li>
             <li>
               <strong className="font-semibold text-slate-900">
                 Corpus Findings &amp; Methodology (/findings/ &amp; /method/):
               </strong>{" "}
               Lays out how the posts were tagged, where VADER missed the mark in
-              our starter set, and how the data is structured.
+              the current corpus, and how the data is structured.
             </li>
           </ul>
         </div>
@@ -103,10 +103,10 @@ export function RationaleEssay() {
       <section className="space-y-6 border-t border-slate-200 pt-10">
         <header>
           <span className="font-mono text-xs uppercase tracking-wider text-emerald-700">
-            02 // Intellectual Context &amp; Disciplinary Grounding
+            // Intellectual Context &amp; Disciplinary Grounding
           </span>
           <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900">
-            2. Intellectual Context &amp; Disciplinary Grounding
+            Intellectual Context &amp; Disciplinary Grounding
           </h2>
         </header>
 
@@ -116,17 +116,17 @@ export function RationaleEssay() {
           </h3>
           <p>
             Sports fans will often use familiar words in ways that are different from their everyday meanings.
-            During games for example, calling a player "cold" or saying they are "cooking" can express praise. Oustide that shared context and in group knowledge, those words 
-            could be interpreted much differently. This is a key explanationon on why general sentiment tools misread
-            a posts tone. This project examines the gap between the words a post contains and the meaning that fans intend. 
+            During games, for example, calling a player "cold" or saying they are "cooking" can express praise. Outside that shared context and in-group knowledge, those words
+            could be interpreted much differently. This helps explain why general sentiment tools misread
+            a post&rsquo;s tone. This project examines the gap between the words a post contains and the meaning that fans intend.
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Why this Format
           </h3>
           <p>
-            As a Computer Science and Linguistics major, I chose this project because it gave me the opportunity to 
-            to connect the two fields and learn through hands on work. Building
+            As a Computer Science and Linguistics major, I chose this project because it gave me the opportunity
+            to connect the two fields and learn through hands-on work. Building
             the site has deepened my understanding of sports discourse. Its
             interactive format lets visitors test posts, compare sentiment
             scores with fan intent, and see mismatches firsthand, something a
@@ -146,7 +146,7 @@ export function RationaleEssay() {
             static word polarity and context-stripped lexicons (Hutto & Gilbert, 2014), much as readers outside a community default to standard dictionary meanings. 
             Online sports discourse exposes the limits of both approaches. After a player does something impressive, fans often post terms such as "cold" or "cooking" to signal high praise, even though standard English treats these words as negative or neutral. 
             A lexicon-based classifier processes surface text without pragmatic context, so it misclassifies these tokens, while group members understand the intended meaning through conversational implicature, 
-            the gap between what is literally said and what is implicated (Grice, 1975). They also rely on stance taking, where speakers evaluate something and position themselves with others in the group (Du Bois, 2007). 
+            the gap between what is literally said and what is implicated (Grice, 1975). They also rely on stancetaking, where speakers evaluate something and position themselves with others in the group (Du Bois, 2007).
           </p>
           <p>
             This relates to the broader constraint in NLP where standard models are trained primarily on formal, edited text and struggle with the rapidly evolving online vernacular (Eisenstein, 2013), 
@@ -157,13 +157,13 @@ export function RationaleEssay() {
           </h3>
           <p>
             To apply these linguistic frameworks directly, I organized the site around a two level annotation scheme
-            designed to isolate the exact spots wehre a literal reading breaks down. At the lexical level each post 
-            is categorized by the specific mechanism that is driving the shift, such as lecival ambiguity (Polysemy), valence inversion,
-            multi-word expressions (Sag et al. 2002), and moprhological blends. This categorized the exact structures that cause static word lists to fail.
-            At the discourse level, each entry records the underlying pragmatic function, those functions include implicature,
-            speech acts presupposition and in group signaling, in order to map how posts establish community belonging or critquing teams/Players. From there, the interface
+            designed to isolate the exact spots where a literal reading breaks down. At the lexical level each post
+            is categorized by the specific mechanism that is driving the shift, such as lexical ambiguity (polysemy), valence inversion,
+            multi-word expressions (Sag et al., 2002), and morphological blends. This categorized the exact structures that cause static word lists to fail.
+            At the discourse level, each entry records the underlying pragmatic function, including implicature,
+            speech acts, presupposition, and in-group signaling. These mechanisms show how posts signal community belonging or criticize teams and players. From there, the interface
             turns this framework into direct comparisons. The Decoder section places the literal reading side by side with the community interpretation while the Playground contrasts
-            VADER's baseline score against a slang adapted version to make the gap more visible. Instead of treating thees classification as statistical noise,
+            VADER's baseline score against a slang-adapted version to make the gap more visible. Instead of treating these classifications as statistical noise,
             the project centers them as the main focus of analysis, documenting when a literal reading fails and the linguistic mechanisms explaining why. 
           </p>
 
@@ -184,10 +184,10 @@ export function RationaleEssay() {
       <section className="space-y-6 border-t border-slate-200 pt-10">
         <header>
           <span className="font-mono text-xs uppercase tracking-wider text-emerald-700">
-            03 // User&apos;s Manual
+            // User&apos;s Manual
           </span>
           <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900">
-            3. User&apos;s Manual (End-User Guide)
+            User&apos;s Manual (End-User Guide)
           </h2>
         </header>
 
@@ -197,7 +197,7 @@ export function RationaleEssay() {
           </h3>
           <p>
             The primary audience is targeted towards sports fans, especially those who are already part of NBA,
-            NFL, and Soccer/Fútbol Twitter communites but also includes anyone interested in sports discourse, as
+            NFL, and Soccer/Fútbol Twitter communities but also includes anyone interested in sports discourse, as
             well as Computer Science and Linguistics students interested in NLP.
           </p>
 
@@ -218,8 +218,8 @@ export function RationaleEssay() {
                 Test Posts in the Playground:
               </strong>{" "}
               Click any sample tweet or type your own post into the box
-              the press compare to see standard VADER&rsquo;s score next to the slang-adapted score. Typed posts 
-              get both VADER score readings but only the preset posts show the Twitter-trained models reading.
+              then press Compare to see standard VADER&rsquo;s score next to the slang-adapted score. Typed posts
+              get both VADER score readings but only the preset posts show the Twitter-trained model&rsquo;s reading.
             </li>
             <li>
               <strong className="font-semibold text-slate-900">
@@ -248,10 +248,10 @@ export function RationaleEssay() {
       <section className="space-y-6 border-t border-slate-200 pt-10">
         <header>
           <span className="font-mono text-xs uppercase tracking-wider text-emerald-700">
-            04 // Limitations &amp; Future Directions
+            // Limitations &amp; Future Directions
           </span>
           <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900">
-            4. Limitations and Future Directions
+            Limitations and Future Directions
           </h2>
         </header>
 
@@ -314,7 +314,7 @@ export function RationaleEssay() {
               With further study of machine-learning methods, I plan to explore building
               a tool or bot that can identify pragmatic and discourse patterns beyond
               the annotated corpus. This would require learning how to train and
-              evaluate a model that depends heavily on context dependentant language.
+              evaluate a model for context-dependent language.
             </li>
             <li>
               <strong className="font-semibold text-slate-900">Add conversation context:</strong>{" "}
@@ -330,18 +330,109 @@ export function RationaleEssay() {
         </div>
       </section>
 
-      {/* 5. References (APA) */}
+      {/* 5. AI Transparency Statement */}
+      <section className="space-y-6 border-t border-slate-200 pt-10">
+        <header>
+          <span className="font-mono text-xs uppercase tracking-wider text-emerald-700">
+            // AI Transparency Statement
+          </span>
+          <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900">
+            AI Transparency Statement
+          </h2>
+        </header>
+        <div className="space-y-4 text-base leading-relaxed text-slate-700">
+          <h3 className="text-lg font-semibold text-slate-900">
+            Initial Research &amp; Model Discovery
+          </h3>
+          <p>
+            When I first started planning the site, I used AI to check for
+            existing NLP repositories or pretrained sentiment models built for
+            social media slang, which pointed me toward Cardiff NLP&rsquo;s
+            Twitter-trained RoBERTa model (
+            <em className="italic">twitter-roberta-base-sentiment-latest</em>).
+          </p>
+          <p>
+            <strong className="font-semibold text-slate-900">Example prompt:</strong>{" "}
+            &ldquo;Are there any existing NLP repositories or pretrained
+            sentiment models trained on sports Twitter slang?&rdquo;
+          </p>
+          <h3 className="pt-2 text-lg font-semibold text-slate-900">
+            Technical Debugging &amp; Code Assistance
+          </h3>
+          <p>
+            I used AI to help for debugging purposes while setting up the Next.js
+            site skeleton and wiring VADER and RoBERTa into the Playground,
+            alongside GitHub Copilot to fix minor typos in my code. It was able to explained how the VADER library 
+            and the Hugging Face RoBERTa model (run offline through Transformers.js) work, helped me set them up and troubleshoot errors I was getting.
+          </p>
+          <p>
+            <strong className="font-semibold text-slate-900">Example prompt:</strong>{" "}
+            &ldquo;I&rsquo;m getting a runtime error trying to run inference
+            with twitter-roberta-base-sentiment-latest in my frontend, what is
+            causing this mismatch?&rdquo;
+          </p>
+          <h3 className="pt-2 text-lg font-semibold text-slate-900">
+            Reflection
+          </h3>
+          <p>
+            Working through this project gave me hands-on practice connecting sociolinguistic concepts like implicature, stancetaking, 
+            and lexical ambiguity directly to how NLP models evaluate real social media posts. Going in, I expected AI tools to speed up the technical implementation, 
+            and they worked well for helping me wire VADER and RoBERTa into the site, troubleshooting runtime errors. With this being said, a major limitation I ran into was source hallucination,
+            AI would occasionally suggest academic sources and claim they supported a specific point, only for me to fact-check the papers myself and realize they didn't match what was being described. I knew this was an issue that AI's had so I was already manually verify every citation, but I found that prompting the AI in specific ways reduced the hallucination rate.
+            keep full control over the tagging, interpretation, and conclusions. In the end, AI worked best as a technical coding assistant and editor rather than a reliable research source.
+          </p>
+        </div>
+      </section>
+
+      {/* 6. References (APA) */}
       <section className="space-y-4 border-t border-slate-200 pt-10">
         <header>
           <span className="font-mono text-xs uppercase tracking-wider text-emerald-700">
-            05 // References
+            // References
           </span>
           <h2 className="mt-1 text-2xl font-bold tracking-tight text-slate-900">
-            5. References (APA)
+            References (APA)
           </h2>
         </header>
 
         <div className="space-y-3 pl-6 -indent-6 text-sm leading-relaxed text-slate-700">
+          <p>
+            Cardiff NLP. (2022).{" "}
+            <em className="italic">twitter-roberta-base-sentiment-latest</em>{" "}
+            [Computer software]. Hugging Face.{" "}
+            <a
+              href="https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest
+            </a>
+          </p>
+          <p>
+            Eskandary, N. (2018). <em className="italic">vader-sentiment</em>{" "}
+            (Version 1.1.3) [Computer software]. GitHub.{" "}
+            <a
+              href="https://github.com/vaderSentiment/vaderSentiment-js"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://github.com/vaderSentiment/vaderSentiment-js
+            </a>
+          </p>
+          <p>
+            Hugging Face. (n.d.). <em className="italic">Transformers.js</em>{" "}
+            [Computer software]. GitHub.{" "}
+            <a
+              href="https://github.com/huggingface/transformers.js"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://github.com/huggingface/transformers.js
+            </a>
+          </p>
           <p>
             Du Bois, J. W. (2007). The stance triangle. In R. Englebretson
             (Ed.),{" "}
@@ -366,7 +457,15 @@ export function RationaleEssay() {
               the Association for Computational Linguistics: Human Language
               Technologies
             </em>{" "}
-            (pp. 359–369). Association for Computational Linguistics.
+            (pp. 359–369). Association for Computational Linguistics.{" "}
+            <a
+              href="https://aclanthology.org/N13-1037.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://aclanthology.org/N13-1037.pdf
+            </a>
           </p>
           <p>
             Grice, H. P. (1975). Logic and conversation. In P. Cole &amp; J. L.
@@ -376,12 +475,38 @@ export function RationaleEssay() {
           </p>
           <p>
             Hutto, C., &amp; Gilbert, E. (2014). VADER: A parsimonious
-            rule-based model for sentiment analysis of social media text. In{" "}
+            rule-based model for sentiment analysis of social media text.{" "}
             <em className="italic">
               Proceedings of the International AAAI Conference on Web and Social
-              Media
+              Media, 8(1)
             </em>
-            , 8(1), 216–225.
+            , 216–225.{" "}
+            <a
+              href="https://doi.org/10.1609/icwsm.v8i1.14550"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://doi.org/10.1609/icwsm.v8i1.14550
+            </a>
+          </p>
+          <p>
+            Loureiro, D., Barbieri, F., Neves, L., Espinosa Anke, L., &amp;
+            Camacho-Collados, J. (2022). TimeLMs: Diachronic language models
+            from Twitter.{" "}
+            <em className="italic">
+              Proceedings of the 60th Annual Meeting of the Association for
+              Computational Linguistics: System Demonstrations
+            </em>
+            , 251–260.{" "}
+            <a
+              href="https://doi.org/10.18653/v1/2022.acl-demo.25"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://doi.org/10.18653/v1/2022.acl-demo.25
+            </a>
           </p>
           <p>
             Sag, I. A., Baldwin, T., Bond, F., Copestake, A., &amp; Flickinger,
