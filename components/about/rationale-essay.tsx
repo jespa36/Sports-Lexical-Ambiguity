@@ -156,34 +156,15 @@ export function RationaleEssay() {
             Linguistic &amp; NLP Grounding
           </h3>
           <p>
-            This project connects word meaning and word structure with how
-            people actually use language in groups. When looking at the words
-            themselves, I tag posts for{" "}
-            <strong className="font-semibold text-slate-900">
-              polysemy and lexical ambiguity
-            </strong>
-            ,{" "}
-            <strong className="font-semibold text-slate-900">
-              valence inversion
-            </strong>
-            ,{" "}
-            <strong className="font-semibold text-slate-900">
-              multi-word expressions
-            </strong>
-            , and{" "}
-            <strong className="font-semibold text-slate-900">
-              morphological blends
-            </strong>
-            . When it comes to context and banter, I draw on{" "}
-            <strong className="font-semibold text-slate-900">
-              Gricean implicature
-            </strong>{" "}
-            (Grice, 1975), speech acts, presupposition, and stance-taking to
-            show how posts signal in-group belonging or roast rival teams. On
-            the NLP side, this builds on research showing how online language
-            drifts away from standard English dictionaries (Eisenstein, 2013)
-            and tests those patterns directly against the VADER sentiment tool
-            (Hutto &amp; Gilbert, 2014).
+            To apply these linguistic frameworks directly, I organized the site around a two level annotation scheme
+            designed to isolate the exact spots wehre a literal reading breaks down. At the lexical level each post 
+            is categorized by the specific mechanism that is driving the shift, such as lecival ambiguity (Polysemy), valence inversion,
+            multi-word expressions (Sag et al. 2002), and moprhological blends. This categorized the exact structures that cause static word lists to fail.
+            At the discourse level, each entry records the underlying pragmatic function, those functions include implicature,
+            speech acts presupposition and in group signaling, in order to map how posts establish community belonging or critquing teams/Players. From there, the interface
+            turns this framework into direct comparisons. The Decoder section places the literal reading side by side with the community interpretation while the Playground contrasts
+            VADER's baseline score against a slang adapted version to make the gap more visible. Instead of treating thees classification as statistical noise,
+            the project centers them as the main focus of analysis, documenting when a literal reading fails and the linguistic mechanisms explaining why. 
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
