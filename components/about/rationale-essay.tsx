@@ -45,7 +45,7 @@ export function RationaleEssay() {
           <p>
             Earlier this semester we talked about lexical ambiguity and I immediately saw the connection of how this occurs frequently on Sports Twitter. Words like &ldquo;cook,&rdquo;
             &ldquo;sell,&rdquo; and &ldquo;fried&rdquo; don&rsquo;t mean the
-            same thing during a live game as they do in other contexts, they depend on other factos such as 
+            same thing during a live game as they do in other contexts, they depend on other factors such as 
             who is posting, who they&rsquo;re talking to, and what just happened
             on the field or court. I created{" "}
             <strong className="font-semibold text-slate-900">
@@ -142,11 +142,15 @@ export function RationaleEssay() {
             Literal Baseline Bias in Sports Discourse
           </h3>
           <p>
-            Standard sentiment tools like VADER, evaluate and process text primarily through static word polarity and context stripped lexicons (Hutto & Gilbert, 2014), and readers outside a community also rely on standard dictionary meanings. When either encounters online sports discourse, 
-            that baseline and approach breaks down. In social media everyday common words that do carry negative or neutral connotations in standard English completely take on different meanings. This is especially prevalent in these three specific communities, 
-            for example often after a player has a good performance or does something impressive users will make posts with terms such as “cold”, or “cooking” to signal high praise, shock and even humor. A basic sentiment tool flags it as negative whereas within the community people pick up on what’s actually meant through 
-            conversational implicature, the gap between what is literally said and what is implicated (Grice 1975) as well as stancetaking where speakers evaluate something that positions themselves with others in the group (Du Bois, 2007).  Many online communities operate this way and it 
-            directly causes a breakdown because standard NLP tools are primarily trained on formal, edited text leaving them unequipped to understand the constantly evolving vernacular used in these communities (Eisenstein, 2013), which leads to NLP systems and tools developing biases.
+            Standard sentiment analysis models like VADER, evaluate and process text primarily through static word polarity and context stripped lexicons (Hutto & Gilbert, 2014), similar to how readers outside a community default to standard dictionary meanings. 
+            Online sports discourse exposes the limitations of both appraoches.
+            that baseline and approach breaks down. In social media everyday common words that do carry negative or neutral connotations in standard English completely 
+            take on different meanings. This is especially prevalent in these three specific communities, 
+            For example often after a player has a good performance or does something impressive users will make posts with terms such as “cold”, or “cooking” to signal high praise, 
+            despite standard A basic sentiment tool flags it as negative or neutral tone. A lexicon based classifier processes surface text without pragmatic context, it continuously misclassifies these
+            tokens, where as group memebers understand the intended meaning through conversational implicature, the gap between what is literally said and 
+            what is implicated (Grice 1975) as well as through stancetaking where speakers evaluate something that positions themselves with others in the group (Du Bois, 2007). This dynamic displays a more broad structural constraint in NLP. 
+            Standard models are trained primarily on formal, edited corpora and struggle to translate rapidly evoling online vernacular(Eisenstein, 2013). This results in unreliable translation outputs for the speech communitities involved in the discourse. 
           </p>
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Linguistic &amp; NLP Grounding
