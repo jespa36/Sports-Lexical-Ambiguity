@@ -57,19 +57,6 @@ export function RationaleEssay() {
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
-            Motivation
-          </h3>
-          <p>
-            To add onto how I got this initial idea, since I am a CS and Lingustics Major, this project gave me the chance to finally connect both areas that I have been studying.
-            I do learn alot by reading and lectures, but for me the best way that I learn and understand new material is through hands on experience or interactive work.
-            Developing this interactive website has allowed for me to get a better understanding of the Linguistic side of my major. An essay could show and explain that a sentiment scorer got a 
-            tweet wrong but by having an interactive portion allows for other people to 
-            people to test examples themselves and see the mismatch happen on
-            the spot. Hosting it on GitHub Pages also keeps the live site and
-            the TypeScript dataset open so any viewers can see the overall process and backend parts of the project.
-          </p>
-
-          <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Architecture &amp; Components
           </h3>
           <p>
@@ -128,27 +115,24 @@ export function RationaleEssay() {
             Problem / Phenomenon Addressed
           </h3>
           <p>
-            Standard rule-based sentiment tools work by checking words against a
-            fixed list where every word has a default positive or negative
-            score. In sports threads, fans constantly flip those meanings—like
-            using &ldquo;This fuckery is forever&rdquo; as hype instead of an
-            insult, dropping local jokes like &ldquo;Wawa Hoagiefest,&rdquo; or
-            mixing in Spanish and Catalan phrases like &ldquo;visca
-            barça.&rdquo; Because those terms either aren&rsquo;t in standard
-            word lists or flip their positive vs. negative lean depending on
-            the game, rule-based models regularly misread what fans actually
-            mean.
+            Sports fans will often use familiar words in ways that are different from their everyday meanings.
+            During games for example, calling a player "cold" or saying they are "cooking" can express praise. Oustide that shared context and in group knowledge, those words 
+            could be interpreted much differently. This is a key explanationon on why general sentiment tools misread
+            a posts tone. This project examines the gap between the words a post contains and the meaning that fans intend. 
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Why this Format
           </h3>
           <p>
-            An academic paper is a good way of explaining and describing the idea just like lectures are, 
-            but when it comes to learning and making these concepts click it's also necessary to get hands-on experience applying or seeing it. 
-            Especially for people who are not involved with or don’t study linguistics. 
-            Developing an interactive website fits because it lets users test out how lexical and pragmatic cues interact in real time. Instead of just reading examples on a page, 
-            visitors can switch between sports communities, compare the baseline sentiment outputs against the actual fan intent, and explore specific linguistic features across real fan posts. 
+            As a Computer Science and Linguistics major, I chose this project because it gave me the opportunity to 
+            to connect the two fields and learn through hands on work. Building
+            the site has deepened my understanding of sports discourse. Its
+            interactive format lets visitors test posts, compare sentiment
+            scores with fan intent, and see mismatches firsthand, something a
+            traditional essay can describe but not demonstrate as directly.
+            Hosting the site and dataset on GitHub also lets visitors explore
+            how the project works.
           </p>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
@@ -304,33 +288,63 @@ export function RationaleEssay() {
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Current Limitations
           </h3>
-          <p>
-            Right now, the dataset has {SPORTSTWT_CORPUS.length} tagged posts so
-            far, as a baseline while I build toward {TARGET_ENTRIES} posts (
-            {TARGET_PER_COMMUNITY} per league). Also, when
-            visitors paste custom tweets into the Playground, a single text box
-            can&rsquo;t see the live score, team rivalries, or reply thread
-            that fans rely on to catch sarcasm or inside jokes.
-          </p>
+          <ol className="list-decimal space-y-2 pl-5">
+            <li>
+              <strong className="font-semibold text-slate-900">Corpus size:</strong>{" "}
+              The current corpus contains {SPORTSTWT_CORPUS.length} tagged posts
+              and is still growing toward a minimum of {TARGET_ENTRIES} posts (
+              {TARGET_PER_COMMUNITY} per league).
+            </li>
+            <li>
+              <strong className="font-semibold text-slate-900">Annotation scope:</strong>{" "}
+              Pragmatic and discourse analyses are available only for posts in
+              the annotated corpus. For other user-submitted posts, the
+              Playground calculates sentiment scores but cannot automatically
+              infer community-specific intent, implicature, or other pragmatic
+              cues.
+            </li>
+            <li>
+              <strong className="font-semibold text-slate-900">Conversation context:</strong>{" "}
+              The Playground analyzes posts without their surrounding reply
+              threads, rivalries, or other conversational cues, limiting its
+              ability to interpret sarcasm and inside jokes.
+            </li>
+            <li>
+              <strong className="font-semibold text-slate-900">Neural model availability:</strong>{" "}
+              A live neural sentiment model is not included because it would
+              require a download of roughly 126 MB.
+            </li>
+          </ol>
 
           <h3 className="pt-2 text-lg font-semibold text-slate-900">
             Future Extensions
           </h3>
-          <p>
-            Expanding on this, the next step is growing the dataset to{' '}
-            {TARGET_ENTRIES} balanced posts across all three leagues. The
-            Playground already includes a small sports slang list (about{' '}
-            {TUNED_RULE_COUNT} rules) that rewrites slang before VADER scores
-            it. I plan to test it on posts it was not written from, to see how
-            much domain terms fix VADER&rsquo;s blind spots and which
-            context-heavy jokes still require reading the whole conversation.
-          </p>
-          Neural model extension temporarily omitted:
-          <p>
-            A further extension I have not built would run a neural sentiment
-            model live in the browser. That needs a download of roughly 126 MB,
-            so I left it out of the current site.
-          </p>        
+          <ol className="list-decimal space-y-2 pl-5">
+            <li>
+              <strong className="font-semibold text-slate-900">Expand the corpus:</strong>{" "}
+              Grow the dataset to {TARGET_ENTRIES} balanced posts across all
+              three leagues, then test the sports slang rules (about{" "}
+              {TUNED_RULE_COUNT}) on posts they were not written from.
+            </li>
+            <li>
+              <strong className="font-semibold text-slate-900">Automate pragmatic analysis:</strong>{" "}
+              With further study of machine-learning methods, I plan to explore building
+              a tool or bot that can identify pragmatic and discourse patterns beyond
+              the annotated corpus. This would require learning how to train and
+              evaluate a model that depends heavily on context dependentant language.
+            </li>
+            <li>
+              <strong className="font-semibold text-slate-900">Add conversation context:</strong>{" "}
+              Do further research and development to incorporate reply threads, rivalries, and
+              other conversational cues to better interpret sarcasm and inside
+              jokes.
+            </li>
+            <li>
+              <strong className="font-semibold text-slate-900">Explore a lighter neural model:</strong>{" "}
+              Look into options for adding neural sentiment comparisons without
+              requiring a roughly 126 MB in-browser download.
+            </li>
+          </ol>
         </div>
       </section>
 

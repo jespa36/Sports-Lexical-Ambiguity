@@ -1,7 +1,7 @@
 import { scoreVader, type VaderResult } from "./vader";
 
 /* Entries the project is aiming for (the corpus is a work in progress). Change the per-community number here and the site text follows. */
-export const TARGET_PER_COMMUNITY = 6;
+export const TARGET_PER_COMMUNITY = 10;
 export const TARGET_ENTRIES = TARGET_PER_COMMUNITY * 3;
 
 export type SportsCommunity = "Soccer/Futbol" | "NBA" | "NFL";
