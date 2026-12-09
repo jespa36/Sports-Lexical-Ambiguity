@@ -362,8 +362,9 @@ export function RationaleEssay() {
           <p>
             I used AI to help for debugging purposes while setting up the Next.js
             site skeleton and wiring VADER and RoBERTa into the Playground,
-            alongside GitHub Copilot to fix minor typos in my code. It was able to explained how the VADER library 
-            and the Hugging Face RoBERTa model (run offline through Transformers.js) work, helped me set them up and troubleshoot errors I was getting.
+            alongside GitHub Copilot to fix minor typos in my code. It explained how the VADER library
+            and the Hugging Face RoBERTa model (run offline through Transformers.js) work, helped me debug and troubleshoot errors I was getting such as 
+            the script that generates the RoBERTa labels offline and the component that displays them.
           </p>
           <p>
             <strong className="font-semibold text-slate-900">Example prompt:</strong>{" "}
@@ -378,8 +379,8 @@ export function RationaleEssay() {
             Working through this project gave me hands-on practice connecting sociolinguistic concepts like implicature, stancetaking, 
             and lexical ambiguity directly to how NLP models evaluate real social media posts. Going in, I expected AI tools to speed up the technical implementation, 
             and they worked well for helping me wire VADER and RoBERTa into the site, troubleshooting runtime errors. With this being said, a major limitation I ran into was source hallucination,
-            AI would occasionally suggest academic sources and claim they supported a specific point, only for me to fact-check the papers myself and realize they didn't match what was being described. I knew this was an issue that AI's had so I was already manually verify every citation, but I found that prompting the AI in specific ways reduced the hallucination rate.
-            keep full control over the tagging, interpretation, and conclusions. In the end, AI worked best as a technical coding assistant and editor rather than a reliable research source.
+            AI would occasionally suggest academic sources and claim they supported a specific point, only for me to fact-check the papers myself and realize they didn't match what was being described. I knew this was an issue AI tools have, so I was already manually verifying every citation, but I found that prompting the AI in specific ways reduced the hallucination rate.
+            In the end, AI worked best as a technical coding assistant and editor rather than a reliable research source.
           </p>
         </div>
       </section>
@@ -407,30 +408,6 @@ export function RationaleEssay() {
               className="underline underline-offset-2"
             >
               https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest
-            </a>
-          </p>
-          <p>
-            Eskandary, N. (2018). <em className="italic">vader-sentiment</em>{" "}
-            (Version 1.1.3) [Computer software]. GitHub.{" "}
-            <a
-              href="https://github.com/vaderSentiment/vaderSentiment-js"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-2"
-            >
-              https://github.com/vaderSentiment/vaderSentiment-js
-            </a>
-          </p>
-          <p>
-            Hugging Face. (n.d.). <em className="italic">Transformers.js</em>{" "}
-            [Computer software]. GitHub.{" "}
-            <a
-              href="https://github.com/huggingface/transformers.js"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-2"
-            >
-              https://github.com/huggingface/transformers.js
             </a>
           </p>
           <p>
@@ -468,10 +445,34 @@ export function RationaleEssay() {
             </a>
           </p>
           <p>
+            Eskandary, N. (2018). <em className="italic">vader-sentiment</em>{" "}
+            (Version 1.1.3) [Computer software]. GitHub.{" "}
+            <a
+              href="https://github.com/vaderSentiment/vaderSentiment-js"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://github.com/vaderSentiment/vaderSentiment-js
+            </a>
+          </p>
+          <p>
             Grice, H. P. (1975). Logic and conversation. In P. Cole &amp; J. L.
             Morgan (Eds.),{" "}
             <em className="italic">Syntax and semantics: Vol. 3. Speech acts</em>{" "}
             (pp. 41–58). Academic Press.
+          </p>
+          <p>
+            Hugging Face. (n.d.). <em className="italic">Transformers.js</em>{" "}
+            [Computer software]. GitHub.{" "}
+            <a
+              href="https://github.com/huggingface/transformers.js"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2"
+            >
+              https://github.com/huggingface/transformers.js
+            </a>
           </p>
           <p>
             Hutto, C., &amp; Gilbert, E. (2014). VADER: A parsimonious
